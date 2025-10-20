@@ -77,7 +77,7 @@ stream247/
 
 - **Language:** Python
 - **Files:** 3
-- **Lines of Code:** 607
+- **Lines of Code:** 473
 - **Status:** Portfolio-Ready
 
 ## 🚧 Future Enhancements
