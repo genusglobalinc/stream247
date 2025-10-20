@@ -1,0 +1,4 @@
+boto3==1.35.60
+opencv-python==4.10.0.84
+Pillow==10.4.0
+tkinterdnd2==0.4.3
